@@ -14,6 +14,8 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
+<p class="text-muted small">* 교신저자 · † 공동 제1저자</p>
+
 <div class="publications">
 
 {% bibliography %}

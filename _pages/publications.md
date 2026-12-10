@@ -14,6 +14,8 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
+<p class="text-muted small">* corresponding author · † equal contribution</p>
+
 <div class="publications">
 
 {% bibliography %}
