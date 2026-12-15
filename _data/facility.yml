@@ -34,6 +34,12 @@
 - category: Processing
   category_ko: 공정
   items:
+    - name: Vacuum Pressure Casting Machine (2,000 °C)
+      name_ko: 진공 가압 주조기 (2,000 °C)
+      maker: Blue Power, MC 20 V
+      note: For alloy melting and casting · Installed December 2026
+      note_ko: 합금 용해·주조용 · 2026년 12월 설치
+      image: facility/mc20v.jpg
     - name: Tube Furnace
       name_ko: 튜브 전기로
       note: For heat treatment
